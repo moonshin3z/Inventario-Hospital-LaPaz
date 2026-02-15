@@ -1,0 +1,660 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|c:\\users\\josue\\source\\repos\\inventario hospital la paz\\inventario hospital la paz\\consultaestados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\consultaestados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\consultaestados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\consultaestados.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\controles\\menudesplegable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\controles\\menudesplegable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\controles\\menudesplegable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\controles\\menudesplegable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\menugeneral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\menugeneral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\menugeneral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\menugeneral.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\consultaequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\consultaequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\consultaequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\consultaequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Inventario Hospital La Paz||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\insertarequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\insertarequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\insertarequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\insertarequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\eliminarequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\eliminarequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\eliminarequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\eliminarequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\report1.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\report1.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\reporteequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\reporteequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\modificarequipo2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\modificarequipo2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\modificarequipo2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\modificarequipo2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\modificarequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\modificarequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\modificarequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\modificarequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\menuusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\menuusuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\insertartipoequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\insertartipoequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\insertartipoequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\insertartipoequipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\eliminarubicaciones2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\eliminarubicaciones2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\eliminarubicaciones2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\eliminarubicaciones2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\eliminarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\eliminarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\eliminarusuario.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\eliminarusuario.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\eliminarusuario.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\eliminarusuario.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\insertarubicaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\insertarubicaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\insertarmarcas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\insertarmarcas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\insertarestado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\insertarestado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\insertarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\insertarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\eliminartipoequipo2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\eliminartipoequipo2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\eliminarusuario2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\eliminarusuario2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\eliminarusuario2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\eliminarusuario2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\eliminarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\eliminarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\ingresousuariosadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\ingresousuariosadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\modificarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\modificarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\modificarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\modificarusuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\inventario hospital la paz\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F72E3B0-85F3-4552-8E74-A258C5D57932}|Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj|solutionrelative:inventario hospital la paz\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "consultaEstados.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\consultaEstados.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\consultaEstados.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\consultaEstados.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "Inventario Hospital La Paz\\consultaEstados.cs [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T18:21:17.854Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "menuDesplegable.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\Controles\\menuDesplegable.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\Controles\\menuDesplegable.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\Controles\\menuDesplegable.cs",
+              "RelativeToolTip": "Inventario Hospital La Paz\\Controles\\menuDesplegable.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAAAB4AAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T17:55:51.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "menuDesplegable.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\Controles\\menuDesplegable.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\Controles\\menuDesplegable.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\Controles\\menuDesplegable.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\Controles\\menuDesplegable.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-29T17:55:41.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "consultaEquipo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\consultaEquipo.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\consultaEquipo.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\consultaEquipo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\consultaEquipo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T15:28:09.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "consultaEquipo.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\consultaEquipo.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\consultaEquipo.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\consultaEquipo.cs",
+              "RelativeToolTip": "Inventario Hospital La Paz\\consultaEquipo.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAWwEAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T20:22:59.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "modificarEquipo.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\modificarEquipo.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\modificarEquipo.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\modificarEquipo.cs",
+              "RelativeToolTip": "Inventario Hospital La Paz\\modificarEquipo.cs",
+              "ViewState": "AQIAAH0AAAAAAAAAAAAYwC4AAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T18:15:28.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "insertarEquipo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\insertarEquipo.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\insertarEquipo.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\insertarEquipo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\insertarEquipo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T14:27:38.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "consultaEstados.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\consultaEstados.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\consultaEstados.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\consultaEstados.cs*",
+              "RelativeToolTip": "Inventario Hospital La Paz\\consultaEstados.cs*",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T18:21:21.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\Form1.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\Form1.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T15:08:48.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "menuGeneral.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\menuGeneral.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\menuGeneral.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\menuGeneral.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\menuGeneral.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-16T21:45:15.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "menuGeneral.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\menuGeneral.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\menuGeneral.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\menuGeneral.cs",
+              "RelativeToolTip": "Inventario Hospital La Paz\\menuGeneral.cs",
+              "ViewState": "AQIAADECAAAAAAAAAAAAAEACAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-16T21:45:31.964Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Inventario Hospital La Paz",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj",
+              "RelativeToolTip": "Inventario Hospital La Paz\\Inventario Hospital La Paz.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2024-09-18T19:58:24.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "insertarEquipo.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\insertarEquipo.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\insertarEquipo.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\insertarEquipo.cs",
+              "RelativeToolTip": "Inventario Hospital La Paz\\insertarEquipo.cs",
+              "ViewState": "AQIAAEMAAAAAAAAAAAAWwDsAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T14:27:41.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "eliminarEquipo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarEquipo.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\eliminarEquipo.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarEquipo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\eliminarEquipo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T18:23:05.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "eliminarEquipo.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarEquipo.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\eliminarEquipo.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarEquipo.cs",
+              "RelativeToolTip": "Inventario Hospital La Paz\\eliminarEquipo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAFQAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T18:23:09.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "menuUsuarios.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\menuUsuarios.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\menuUsuarios.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\menuUsuarios.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\menuUsuarios.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-16T21:45:14.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\Form1.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\Form1.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\Form1.cs",
+              "RelativeToolTip": "Inventario Hospital La Paz\\Form1.cs",
+              "ViewState": "AQIAAHoAAAAAAAAAAAAUwEAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T15:08:50.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Report1.rdlc [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\Report1.rdlc",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\Report1.rdlc",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\Report1.rdlc [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\Report1.rdlc [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2024-09-17T14:01:17.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ReporteEquipo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\ReporteEquipo.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\ReporteEquipo.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\ReporteEquipo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\ReporteEquipo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-16T21:46:03.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "modificarEquipo2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\modificarEquipo2.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\modificarEquipo2.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\modificarEquipo2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\modificarEquipo2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-20T14:25:30.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "modificarEquipo2.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\modificarEquipo2.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\modificarEquipo2.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\modificarEquipo2.cs",
+              "RelativeToolTip": "Inventario Hospital La Paz\\modificarEquipo2.cs",
+              "ViewState": "AQIAAIkAAAAAAAAAAAAuwBMAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-20T14:25:58.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "modificarEquipo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\modificarEquipo.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\modificarEquipo.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\modificarEquipo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\modificarEquipo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T14:56:32.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "insertarTipoEquipo.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\insertarTipoEquipo.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\insertarTipoEquipo.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\insertarTipoEquipo.cs",
+              "RelativeToolTip": "Inventario Hospital La Paz\\insertarTipoEquipo.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAACYAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T15:14:52.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "insertarTipoEquipo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\insertarTipoEquipo.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\insertarTipoEquipo.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\insertarTipoEquipo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\insertarTipoEquipo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T14:54:19.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "eliminarUbicaciones2.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarUbicaciones2.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\eliminarUbicaciones2.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarUbicaciones2.cs",
+              "RelativeToolTip": "Inventario Hospital La Paz\\eliminarUbicaciones2.cs",
+              "ViewState": "AQIAADwAAAAAAAAAAAAgwEAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-14T16:21:56.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "eliminarUsuario.resx",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarUsuario.resx",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\eliminarUsuario.resx",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarUsuario.resx",
+              "RelativeToolTip": "Inventario Hospital La Paz\\eliminarUsuario.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2024-09-28T03:32:31.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "eliminarUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarUsuario.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\eliminarUsuario.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarUsuario.cs",
+              "RelativeToolTip": "Inventario Hospital La Paz\\eliminarUsuario.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAD4vzIAAABgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T15:40:48.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "eliminarUbicaciones2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarUbicaciones2.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\eliminarUbicaciones2.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarUbicaciones2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\eliminarUbicaciones2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-19T14:37:05.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "eliminarUsuario.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarUsuario.Designer.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\eliminarUsuario.Designer.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarUsuario.Designer.cs",
+              "RelativeToolTip": "Inventario Hospital La Paz\\eliminarUsuario.Designer.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-28T03:32:31.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "insertarUbicaciones.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\insertarUbicaciones.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\insertarUbicaciones.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\insertarUbicaciones.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\insertarUbicaciones.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T14:54:48.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "insertarEstado.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\insertarEstado.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\insertarEstado.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\insertarEstado.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\insertarEstado.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T14:58:35.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "insertarMarcas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\insertarMarcas.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\insertarMarcas.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\insertarMarcas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\insertarMarcas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T14:33:02.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "insertarUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\insertarUsuario.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\insertarUsuario.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\insertarUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\insertarUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T14:55:25.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "eliminarTipoEquipo2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarTipoEquipo2.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\eliminarTipoEquipo2.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarTipoEquipo2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\eliminarTipoEquipo2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-19T14:37:10.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "eliminarUsuario2.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarUsuario2.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\eliminarUsuario2.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarUsuario2.cs",
+              "RelativeToolTip": "Inventario Hospital La Paz\\eliminarUsuario2.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAgwB8AAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-18T16:05:58.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "eliminarUsuario2.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarUsuario2.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\eliminarUsuario2.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarUsuario2.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\eliminarUsuario2.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T15:40:46.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "eliminarUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarUsuario.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\eliminarUsuario.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\eliminarUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\eliminarUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T15:40:47.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ingresoUsuariosAdmin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\ingresoUsuariosAdmin.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\ingresoUsuariosAdmin.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\ingresoUsuariosAdmin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\ingresoUsuariosAdmin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T15:52:42.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "modificarUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\modificarUsuario.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\modificarUsuario.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\modificarUsuario.cs",
+              "RelativeToolTip": "Inventario Hospital La Paz\\modificarUsuario.cs",
+              "ViewState": "AQIAADwAAAAAAAAAAAAjwEcAAABgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T15:40:32.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "modificarUsuario.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\modificarUsuario.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\modificarUsuario.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\modificarUsuario.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Inventario Hospital La Paz\\modificarUsuario.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T15:40:31.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\Program.cs",
+              "RelativeDocumentMoniker": "Inventario Hospital La Paz\\Program.cs",
+              "ToolTip": "C:\\Users\\josue\\source\\repos\\Inventario Hospital La Paz\\Inventario Hospital La Paz\\Program.cs",
+              "RelativeToolTip": "Inventario Hospital La Paz\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-17T14:01:15.186Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

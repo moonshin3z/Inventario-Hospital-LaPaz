@@ -1,0 +1,110 @@
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\bdInventarioHospitalLaPaz.accdb
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\SqlServerTypes\x64\msvcr120.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\SqlServerTypes\x86\msvcr120.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\bdInventarioLaPaz1.accdb
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\Inventario Hospital La Paz.exe.config
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\Inventario Hospital La Paz.exe.manifest
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\Inventario Hospital La Paz.application
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\Inventario Hospital La Paz.exe
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\Inventario Hospital La Paz.pdb
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\Microsoft.ReportViewer.Common.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\Microsoft.ReportViewer.Design.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\Microsoft.ReportViewer.WinForms.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\Microsoft.SqlServer.Types.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\EnvDTE.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\stdole.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\bin\Release\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario Hospital La Paz.csproj.AssemblyReference.cache
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.consultaEquipo.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.consultaEstados.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.consultaMarca.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.consultaTipoEquipo.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.consultaUbicaciones.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.consultaUsuarios.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.Controles.menuDesplegable.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.eliminarEquipo.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.eliminarEquipo2.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.eliminarEstado.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.eliminarEstado2.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.eliminarMarca.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.eliminarMarca2.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.eliminarTipoEquipo.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.eliminarTipoEquipo2.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.eliminarUbicaciones.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.eliminarUbicaciones2.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.eliminarUsuario.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.eliminarUsuario2.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.Form1.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.ingresoUsuariosAdmin.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.insertarEquipo.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.insertarEstado.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.insertarMarcas.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.insertarTipoEquipo.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.insertarUbicaciones.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.insertarUsuario.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.menuGeneral.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.menuUsuarios.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.modificarEquipo.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.modificarEquipo2.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.modificarEstado.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.modificarEstado2.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.modificarMarca.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.modificarMarca2.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.modificarTipoEquipo.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.modificarTipoEquipo2.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.modificarUbicaciones.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.modificarUbicaciones2.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.modificarUsuario.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.modificarUsuario2.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.Properties.Resources.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario_Hospital_La_Paz.ReporteEquipo.resources
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario Hospital La Paz.csproj.GenerateResource.cache
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario Hospital La Paz.csproj.CoreCompileInputs.cache
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario Hospital La Paz.exe.manifest
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario Hospital La Paz.application
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventar.6F1235E7.Up2Date
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario Hospital La Paz.exe
+C:\Users\josue\source\repos\Inventario Hospital La Paz\Inventario Hospital La Paz\obj\Release\Inventario Hospital La Paz.pdb
